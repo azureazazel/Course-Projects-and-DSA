@@ -24,7 +24,7 @@ public class Quicksort{
         return i+1;
     }
     public static void main(String[] args){
-        int[] arr = {10, 7, 8, 9, 1, 5};
+        int[] arr = {1, 9, 10, 98, 0, 5};
         quicksort(arr, 0, arr.length - 1);
         System.out.println("Sorted array:");
         for (int num : arr) {

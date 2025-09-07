@@ -1,4 +1,3 @@
-import java.util.Collections;
 public class Jump_search{
     public static int Jump(int[] arr, int target){
         int n = arr.length;

@@ -13,8 +13,8 @@ public class Coin_change{
         return amount==0?count:-1;
     }
     public static void main(String[] args){
-        int[] coins = {1,5,10,25};
-        int amount = 89;
+        int[] coins = {2,15,25};
+        int amount = 30;
         int result = coin(coins, amount);
         if (result!=-1) {
             System.out.println("The mininmum number of coins to fill the purse for that amount is "+ result);
